@@ -1,6 +1,6 @@
 from flask import Flask
 from flask_sqlalchemy import SQLAlchemy
-from what_to_watch.settings import Config
+from settings import Config
 from flask_migrate import Migrate
 
 app = Flask(__name__)
